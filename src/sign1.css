@@ -1,0 +1,16 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    border: 1px solid black;
+    width: 170px;
+    height: 5px;
+}
+
+.indicator{
+    height: 3.5px;
+    transition: all 0.5s;
+}
